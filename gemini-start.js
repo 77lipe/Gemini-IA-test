@@ -1,9 +1,7 @@
-// gemini-start.js
-
-import dotenv from "dotenv" // Importa a biblioteca dotenv
+import dotenv from "dotenv" 
 import { GoogleGenerativeAI } from "@google/generative-ai"
 
-dotenv.config() // Carrega as variáveis do arquivo .env
+dotenv.config() 
 
 export async function main(prompt) {
   const genAI = new GoogleGenerativeAI(process.env.API_KEY)
